@@ -1,7 +1,7 @@
 namespace video_vp9;
 
 import std;
-import .internal.core;
+import .internal.video_vp9_core;
 
 struct Vp9Header {
     frame_marker: i64  = 2,
@@ -39,7 +39,7 @@ fn decode_picture(req: Vp9Header&) -> Vp9Picture {
     return Vp9Picture {
         ok:          true,
         rc:          0,
-        bit_depth:   core::profile_bit_depth(req.profile),
+        bit_depth:   video_vp9_core::profile_bit_depth(req.profile),
         is_keyframe: req.keyframe,
     };
 }

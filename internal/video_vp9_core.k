@@ -1,4 +1,4 @@
-namespace core;
+namespace video_vp9_core;
 
 import std;
 
