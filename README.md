@@ -1,6 +1,6 @@
 # k-video-vp9
 
-K1590 · 网页视频后端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1590 · 网页视频后端 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K VP9 未压缩帧头解析器，校验 2 位帧标记(0b10)、Profile(0..3)与关键帧同步字(0x49 0x83 0x42)。
 
@@ -11,7 +11,7 @@ K1590 · 网页视频后端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import video_vp9;`：
 
 ```sh
-k add kense-labs/k-video-vp9 --version "^0.1.0"
+k add kense-labs/k-video-vp9 --version "^0.1.1"
 k lock
 k audit
 ```
