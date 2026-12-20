@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K VP9 未压缩帧头解析器，校验 2 位帧标记(0b10)、Profile(0..3)与关键帧同步字(0x49 0x83 0x42)。",
+  "domain": "帧标记、Profile(0..4)、关键帧标志与同步字匹配共 24 组 VP9 验证。",
+  "mutant": [
+    "    if req.keyframe && !req.sync_code_ok {",
+    "    if false {"
+  ]
+}
