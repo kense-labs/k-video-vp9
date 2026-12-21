@@ -18,7 +18,7 @@ struct Vp9Picture {
     is_keyframe: bool = false,
 }
 
-fn vp9_diagnostic(rc: i64) -> const u8[:] {
+inline fn vp9_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_vp9_frame_marker"; }
     if rc == 2 { return "unsupported_vp9_profile"; }
@@ -26,7 +26,7 @@ fn vp9_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn decode_picture(req: Vp9Header&) -> Vp9Picture {
+inline fn decode_picture(req: Vp9Header&) -> Vp9Picture {
     if req.frame_marker != 2 {
         return Vp9Picture { ok: false, rc: 1, .. };
     }
